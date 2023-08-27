@@ -1,3 +1,3 @@
 ### This is Home Page
 list:
-* page1 
+* [new page](https://github.com/julia-cierna/wiki_test/wiki/New-Page) 
